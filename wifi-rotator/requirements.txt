@@ -1,0 +1,4 @@
+selenium
+qrcode[pil]
+pyperclip
+customtkinter

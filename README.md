@@ -40,12 +40,14 @@ You can configure this tool in two ways: using the graphical setup wizard (Recom
 4. *(Optional)* Update the `element_ids` dictionary if you do not use the MTN ZLT M80 PLUS router. 
 5. Save the file.
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## ⌨️ Raycast Integration
 1. Open Raycast -> **Extensions** -> **Script Commands**.
 2. Add the directory where you saved `change_wifi.py`.
 3. Search for "Change WiFi Password" in Raycast.
 4. *(Optional)* Assign a hotkey (e.g., `Ctrl+Alt+W`) in Raycast settings.
+
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.

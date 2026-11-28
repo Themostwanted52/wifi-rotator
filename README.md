@@ -20,3 +20,27 @@ A Python-based tool designed to automatically rotate your Wi-Fi network name (SS
    ```bash
    git clone https://github.com/yourusername/wifi-rotator.git
    cd wifi-rotator
+
+   ## ⚙️ Setup
+
+You can configure this tool in two ways: using the graphical setup wizard (Recommended) or manually editing the config file.
+
+### Option A: The GUI Setup Wizard (Easiest)
+1. Make sure you have installed the requirements (`pip install -r requirements.txt`).
+2. Double-click **`WifiManagerGUI.py`** (or run `python WifiManagerGUI.py` in your terminal).
+3. Enter your Router IP, Admin Username, and Admin Password in the window.
+4. *(Optional)* If you have a different router model, click the **Advanced Settings** tab to update the HTML Element IDs. 
+5. Click **Save Configuration**. This will automatically generate the `config.json` file for you.
+
+### Option B: Manual Configuration
+1. Rename `config.example.json` to `config.json`.
+2. Open `config.json` in Notepad.
+3. Enter your Router IP, Admin Username, and Admin Password.
+4. *(Optional)* Update the `element_ids` dictionary if you do not use the MTN ZLT M80 PLUS router. 
+5. Save the file.
+
+## ⌨️ Raycast Integration
+1. Open Raycast -> **Extensions** -> **Script Commands**.
+2. Add the directory where you saved `change_wifi.py`.
+3. Search for "Change WiFi Password" in Raycast.
+4. *(Optional)* Assign a hotkey (e.g., `Ctrl+Alt+W`) in Raycast settings.

@@ -1,0 +1,16 @@
+{
+  "router_url": "http://192.168.0.1",
+  "username": "admin",
+  "password": "admin",
+  "wifi_settings_url": "http://192.168.0.1/#wifi_main",
+  "element_ids": {
+    "login_user": "username",
+    "login_pwd": "password",
+    "login_btn": "btnLogin",
+    "ssid": "ssid",
+    "wifi_pwd_hidden": "pwdWPAKey",
+    "wifi_pwd_visible": "txtWPAKey",
+    "apply_btn": "applyForm",
+    "confirm_btn": "yesbtn"
+  }
+}

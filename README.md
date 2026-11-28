@@ -21,7 +21,8 @@ A Python-based tool designed to automatically rotate your Wi-Fi network name (SS
    git clone https://github.com/yourusername/wifi-rotator.git
    cd wifi-rotator
 
-   ## ⚙️ Setup
+
+## ⚙️ Setup
 
 You can configure this tool in two ways: using the graphical setup wizard (Recommended) or manually editing the config file.
 
